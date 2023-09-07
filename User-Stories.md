@@ -105,6 +105,19 @@
 ### Updates Today
 * I want any tasks created on a given day in the weekly schedule to become my "Today" tasks once it becomes that day
 
+## Views
+
+### List View
+* Once I create a project, I want to be able to select the view in which my tasks are laid out
+  * In list view, all the tasks will be displayed top down in sequential order
+
+### Board View
+* Once I create a project, I want to be able to select the view in which my tasks are laid out
+  * In board view, I can create named sections into which I can add tasks
+    * This will allow me to add greater organization to my tasks
+    * Eventually I would like to be able to drag and drop tasks between sections
+
+
 ## Search
 
 ### Search feature
