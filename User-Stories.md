@@ -82,6 +82,36 @@
   * By clicking the delete button in the top right of any task
   * Or by marking the task as complete, after which it will disappear
 
+## Categories
+
+### Today Category
+* As a logged in user, I want to be able to view tasks that I have scheduled for today
+  * Without having to specifically add them into a project that's called today
+  * Instead it will simply be a selectable category in the lefthand menu
+
+### Adding tasks
+* As a logged in user, I want to be able to add tasks to the "Today" category
+  * Full task crud as with any other project
+
+### Home page
+* As a logged in user, I want this to be my home page
+  * So long as I haven't selected any projects
+
+### Weekly category
+* As a logged in user, I want to be able to see the week ahead of me
+  * As well as summaries of any tasks I have put into those days
+    * And be able to create tasks in any given day
+
+### Updates Today
+* I want any tasks created on a given day in the weekly schedule to become my "Today" tasks once it becomes that day
+
+## Search
+
+### Search feature
+* As a logged in user, I want to be able to search through all of my tasks to find the one I'm looking for
+  * Once it is found, I want the main page to update
+    * Displaying the project or category that task is in
+    * If necessary, scrolling the view until the task I searched is at the top of the page.
 
 
 
