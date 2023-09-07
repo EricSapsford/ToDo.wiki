@@ -29,7 +29,7 @@
   * By hitting the "+" button on any project or default category, I can create a task
     * It will only appear on that project or category
 
-## View all Tasks
+### View all Tasks
 * As a logged in user, I want to be able to see all my tasks
   * Only on the project or category that they belong to
 
