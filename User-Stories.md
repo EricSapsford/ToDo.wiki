@@ -126,6 +126,15 @@
     * Displaying the project or category that task is in
     * If necessary, scrolling the view until the task I searched is at the top of the page.
 
+## AWS
+
+### Pictures
+* I would like to be able to upload pictures or thumbnails to projects, tasks, and sections
+
+
+## Drag and Drop
+* I would like to be able to drag and drop tasks between sections, re-order tasks in lists, and re-order projects on the left-hand menu
+
 
 
 
