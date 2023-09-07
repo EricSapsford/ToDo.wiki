@@ -133,6 +133,8 @@
 
 
 ## Drag and Drop
+
+### Drag and Drop
 * I would like to be able to drag and drop tasks between sections, re-order tasks in lists, and re-order projects on the left-hand menu
 
 
