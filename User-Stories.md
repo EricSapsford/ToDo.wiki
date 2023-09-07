@@ -24,7 +24,7 @@
 
 ## Tasks
 
-## Create Tasks
+### Create Tasks
 * As a logged in user, I want to be able to add tasks to any category
   * By hitting the "+" button on any project or default category, I can create a task
     * It will only appear on that project or category
